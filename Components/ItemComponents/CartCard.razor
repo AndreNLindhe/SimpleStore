@@ -1,0 +1,13 @@
+<section class="cartWrapper">
+    @foreach (var item in cart)
+    {
+        <section class="CartItem">
+            <h2>@item.ItemName</h2>
+            <span>@item.Price</span>
+        </section>
+    }
+</section>
+
+@code {
+    [Inject] public ItemCart cart { get; set; }
+}

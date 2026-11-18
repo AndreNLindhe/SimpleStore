@@ -1,0 +1,20 @@
+{
+  "version": 2,
+  "dgSpecHash": "KSkh7xzHD5Q=",
+  "success": true,
+  "projectFilePath": "C:\\Skola\\Projects\\WebbServ\\SimpleStore\\SimpleStore.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Penguin\\.nuget\\packages\\microsoft.aspnetcore.app.internal.assets\\10.0.15\\microsoft.aspnetcore.app.internal.assets.10.0.15.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json.",
+      "projectPath": "C:\\Skola\\Projects\\WebbServ\\SimpleStore\\SimpleStore.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Skola\\Projects\\WebbServ\\SimpleStore\\SimpleStore.csproj",
+      "targetGraphs": []
+    }
+  ]
+}

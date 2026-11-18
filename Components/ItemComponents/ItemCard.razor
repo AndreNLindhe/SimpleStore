@@ -1,0 +1,25 @@
+
+<section class="itemcard">
+    <img src="@item.ImgSrc" />
+    <h2>@item.ItemName</h2>
+
+    <p>@item.ItemDesc.Substring(0, length > 20 ? 20 : length)</p>
+
+    <span>Price: @item.Price Kr</span>
+    <span @onclick="AddToCart" class="buyBtn">Lägg till</span>
+    <a class="detailsLink" href="#">Details</a>
+</section>
+
+
+
+@code {
+    [Parameter]
+    [EditorRequired]
+    public Item item { get; set; } = new();
+    private int length => item.ItemDesc.Length;
+    [Inject] public ItemCart cart { get; set; }
+    private void AddToCart()
+    {
+        cart.Add(item);
+    }
+}
