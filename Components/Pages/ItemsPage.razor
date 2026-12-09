@@ -1,0 +1,20 @@
+@page "/categories"
+@rendermode InteractiveServer
+
+<p>Filter:</p>
+<button @onclick='() => Filter("Electronics")'>Electronics</button>
+<button @onclick='() => Filter("Bath")'>Bath</button>
+<button @onclick='() => Filter("Personal")'>Personal</button>
+
+<ItemPresentation category="@categoryString" />
+
+@code {
+    public string categoryString { get; set; } = "";
+
+    [Inject] public NavigationManager navi { get; set; }
+
+    private void Filter(string c)
+    {
+        categoryString = c;
+    }
+}

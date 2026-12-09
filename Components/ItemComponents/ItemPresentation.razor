@@ -1,0 +1,24 @@
+@using System.Data.Common
+@rendermode InteractiveServer
+
+<section class="ItemWrapper">
+    @foreach (var item in result)
+    {
+        @if (item.Category == category)
+        {
+            <ItemCard item="item" />
+        }
+    }
+</section>
+
+@code {
+    [Inject] public DataBase db { get; set; }
+
+    [Parameter]
+    public string category { get; set; } = "";
+
+    List<Item> result => db.ItemTable;
+
+    
+
+}
